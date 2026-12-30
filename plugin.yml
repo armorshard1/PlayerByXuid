@@ -1,0 +1,6 @@
+name: PlayerByXuid
+main: armorshard\playerbyxuid\Main
+author: "armorshard"
+version: "1.0.0"
+description: "PocketMine-MP API plugin to get online players by their XUID"
+api: "5.0.0"
